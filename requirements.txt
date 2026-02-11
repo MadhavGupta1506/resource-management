@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+asyncpg
+python-dotenv
+authlib
+httpx
+python-jose[cryptography]
+alembic
